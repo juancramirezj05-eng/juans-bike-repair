@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juans Bike Repair — Fahrradwerkstatt in Berlin-Reinickendorf</title>
+  <meta name="description" content="Schnelle &amp; faire Fahrradreparatur in Berlin-Reinickendorf: Cityräder, Rennräder, Klassiker &amp; E-Bikes. Transparente Festpreise, oft am selben Tag fertig – auch als Hausbesuch.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='18' fill='%23FF6A00'/%3E%3Ccircle cx='18' cy='18' r='10' fill='none' stroke='%23FFFFFF' stroke-width='2.2'/%3E%3Ccircle cx='18' cy='18' r='2.5' fill='%23FFFFFF'/%3E%3Cpath d='M18 8v20M8 18h20M11 11l14 14M25 11L11 25' stroke='%23FFFFFF' stroke-width='1.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Direkt zum Inhalt springen</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Juans Bike Repair Startseite">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <circle cx="12" cy="12" r="8.5" />
+            <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+            <path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand__text" translate="no"><strong>Juans</strong> <span>Bike Repair</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Hauptnavigation">
+        <ul class="nav-links">
+          <li><a href="#leistungen" data-i18n="nav.services">Leistungen</a></li>
+          <li><a href="#preise" data-i18n="nav.prices">Preise</a></li>
+          <li><a href="#vorher-nachher" data-i18n="nav.beforeAfter">Vorher &amp; Nachher</a></li>
+          <li><a href="#hausbesuch" data-i18n="nav.homeVisit">Hausbesuch</a></li>
+          <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="https://wa.me/4915222740300" data-wa="repair" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span data-i18n="nav.whatsapp">WhatsApp</span>
+        </a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-mobile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile Navigation">
+    <ul class="nav-mobile__list">
+      <li><a href="#leistungen" data-i18n="nav.services">Leistungen</a></li>
+      <li><a href="#preise" data-i18n="nav.prices">Preise</a></li>
+      <li><a href="#kostencheck" data-i18n="nav.costCheck">Kosten-Check</a></li>
+      <li><a href="#vorher-nachher" data-i18n="nav.beforeAfter">Vorher &amp; Nachher</a></li>
+      <li><a href="#hausbesuch" data-i18n="nav.homeVisit">Hausbesuch</a></li>
+      <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
+    </ul>
+    <div class="nav-mobile__actions">
+      <a class="btn btn--primary" href="https://wa.me/4915222740300" data-wa="repair" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        <span data-i18n="hero.ctaWa">Per WhatsApp anfragen</span>
+      </a>
+      <a class="btn btn--outline" href="tel:+4915222740300" data-phone-link>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span data-i18n="hero.ctaCall">Jetzt anrufen</span>
+      </a>
+    </div>
+  </nav>
+
+  <main id="inhalt">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="location-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span><span data-i18n="hero.locationPrefix">Deine Fahrradwerkstatt in</span> <span data-config="district" translate="no">Berlin-Reinickendorf</span></span>
+          </div>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero.titleMain">Schnelle &amp; faire Fahrradreparatur</span> <span class="text-accent" data-i18n="hero.titleAccent">im Kiez</span>
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            Wir reparieren Cityräder, Rennräder und E-Bikes – ohne lange Wartezeiten. Schick uns ein Foto, wir sagen dir, was es kostet.
+          </p>
+
+          <a class="hero__home-visit" href="#hausbesuch">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+              <path d="M9 21v-6h6v6" />
+            </svg>
+            <span data-i18n="hero.homeVisitLink">Auch als Hausbesuch: Wir kommen zu dir nach Hause</span>
+          </a>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://wa.me/4915222740300" data-wa="repair" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span data-i18n="hero.ctaWa">Per WhatsApp anfragen</span>
+            </a>
+            <a class="btn btn--outline" href="tel:+4915222740300" data-phone-link>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span data-i18n="hero.ctaCall">Jetzt anrufen</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__image-wrap">
+            <img src="assets/hero-werkstatt.jpg" alt="Helle Fahrradwerkstatt von Juans Bike Repair in Berlin-Reinickendorf mit Fahrrad am Montageständer" width="960" height="720">
+          </div>
+          <div class="hero__floating-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+            <span data-i18n="hero.walkIn">Ohne Termin vorbeikommen</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Promises Bar -->
+    <section class="promises" aria-label="Unsere Versprechen">
+      <div class="container promises__grid">
+        <div class="promise-item">
+          <span class="promise-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </span>
+          <span class="promise-item__label" data-i18n="promises.0">Oft am selben Tag fertig</span>
+        </div>
+
+        <div class="promise-item">
+          <span class="promise-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+              <line x1="7" y1="7" x2="7.01" y2="7" />
+            </svg>
+          </span>
+          <span class="promise-item__label" data-i18n="promises.1">Transparente Festpreise</span>
+        </div>
+
+        <div class="promise-item">
+          <span class="promise-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="18" height="10" rx="2" />
+              <line x1="22" y1="11" x2="22" y2="13" />
+              <polyline points="11 9.5 9.5 12 12.5 12 11 14.5" />
+            </svg>
+          </span>
+          <span class="promise-item__label" data-i18n="promises.2">Alle Marken &amp; E-Bikes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Leistungen & Preise -->
+    <section class="section" id="leistungen">
+      <div class="container" id="preise">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="services.eyebrow">Leistungen &amp; Preise</span>
+          <h2 class="section-title" data-i18n="services.title">Klare Festpreise ohne Überraschungen</h2>
+          <p class="section-lead" data-i18n="services.lead">
+            Egal ob schneller Schlauchwechsel, präzise eingestellte Bremsen oder komplette E-Bike-Inspektion – bei uns weißt du immer schon vorher, was auf dich zukommt.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <h3 class="service-card__title" data-i18n="services.items.schlauch.title">Schlauch- &amp; Reifenwechsel</h3>
+              <p class="service-card__desc" data-i18n="services.items.schlauch.desc">
+                Platter Reifen? Wir wechseln Schlauch oder Mantel inkl. Kontrolle von Felge und Felgenband – auch am Hinterrad mit Nabenschaltung.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="18">ab 18 €</span>
+              <span class="service-card__note" data-i18n="services.taxNote">inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <h3 class="service-card__title" data-i18n="services.items.bremsen-schaltung.title">Bremsen &amp; Schaltung einstellen</h3>
+              <p class="service-card__desc" data-i18n="services.items.bremsen-schaltung.desc">
+                Schleifende Bremsen oder springende Gänge? Wir justieren Felgen- und Scheibenbremsen sowie Ketten- und Nabenschaltungen präzise.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="25">ab 25 €</span>
+              <span class="service-card__note" data-i18n="services.taxNote">inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <h3 class="service-card__title" data-i18n="services.items.kleine-inspektion.title">Kleine Inspektion / Sicherheitscheck</h3>
+              <p class="service-card__desc" data-i18n="services.items.kleine-inspektion.desc">
+                Gründlicher Sicherheitscheck für Alltag und Saisonstart: Bremsen, Schaltung, Lichtanlage, Reifendruck, Kette und alle Schraubverbindungen.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="49">ab 49 €</span>
+              <span class="service-card__note" data-i18n="services.taxNote">inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <div class="service-card__meta">
+                <span class="service-card__badge" data-i18n="services.items.grosse-inspektion.badge">Standardräder</span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.grosse-inspektion.title">Große Inspektion komplett</h3>
+              <p class="service-card__desc" data-i18n="services.items.grosse-inspektion.desc">
+                Kompletter Rundum-Service für Standardräder ohne Motor: Bremsen &amp; Schaltung einstellen, Antrieb reinigen &amp; ölen, Lager prüfen und Laufräder kontrollieren.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="89">ab 89 €</span>
+              <span class="service-card__note" data-i18n="services.standardNote">Standardräder ohne Motor · inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <div class="service-card__meta">
+                <span class="service-card__badge" data-i18n="services.items.ebike-check.badge">E-Bike</span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.ebike-check.title">E-Bike Check &amp; Diagnose</h3>
+              <p class="service-card__desc" data-i18n="services.items.ebike-check.desc">
+                System- und Sicherheitsprüfung für dein Pedelec: Akku, Motor, Display, Kabel, Bremsen und Antrieb – schnell und zuverlässig geprüft.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="39">ab 39 €</span>
+              <span class="service-card__note" data-i18n="services.taxNote">inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+
+          <!-- 6 (NEW/UPDATED) -->
+          <article class="service-card service-card--featured">
+            <div class="service-card__top">
+              <div class="service-card__meta">
+                <span class="service-card__badge" data-i18n="services.items.grosse-ebike-inspektion.badge">E-Bike Komplett</span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.grosse-ebike-inspektion.title">Große E-Bike Inspektion</h3>
+              <p class="service-card__desc" data-i18n="services.items.grosse-ebike-inspektion.desc">
+                Kompletter Rundum-Service speziell für E-Bikes: Bremsen &amp; Schaltung einstellen, Antrieb reinigen &amp; schmieren, Akku, Motor, Display &amp; Kabel prüfen, Lager &amp; Verschleißteile kontrollieren.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="150">ab 150 €</span>
+              <span class="service-card__note" data-i18n="services.taxNote">inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <h3 class="service-card__title" data-i18n="services.items.laufrad.title">Laufrad zentrieren</h3>
+              <p class="service-card__desc" data-i18n="services.items.laufrad.desc">
+                Achter im Rad oder lockere Speichen? Wir richten dein Laufrad sauber im Zentrierständer, damit es wieder rund und stabil läuft.
+              </p>
+            </div>
+            <div class="service-card__footer">
+              <span class="service-card__price" data-price-eur="20">ab 20 €</span>
+              <span class="service-card__note" data-i18n="services.taxNote">inkl. MwSt., zzgl. Material</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="prices-footnote">
+          <div>
+            <strong data-i18n="services.footnoteStrong">Alle Preise inkl. MwSt., zzgl. Material.</strong> <span data-i18n="services.footnoteRest">Größere Reparaturen besprechen wir immer vorher mit dir – garantiert keine versteckten Kosten.</span>
+          </div>
+          <a class="btn btn--dark btn--sm" href="#kostencheck" data-i18n="services.footnoteBtn">Kosten-Check starten</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interaktiver Kosten-Check -->
+    <section class="section section--subtle" id="kostencheck">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="costCheck.eyebrow">Kosten-Check</span>
+          <h2 class="section-title" data-i18n="costCheck.title">Was kostet deine Reparatur ungefähr?</h2>
+          <p class="section-lead" data-i18n="costCheck.lead">
+            Beschreib kurz das Problem an deinem Fahrrad – unser Kosten-Check zeigt dir sofort die passenden Festpreise. Danach kannst du deine Beschreibung mit einem Klick per WhatsApp schicken.
+          </p>
+        </div>
+
+        <div class="kostencheck-box">
+          <div class="kostencheck-grid">
+            <form class="kostencheck-form" id="kostencheck-form">
+              <label for="kostencheck-input" data-i18n="costCheck.label">Was macht dein Fahrrad gerade?</label>
+              <textarea
+                class="kostencheck-textarea"
+                id="kostencheck-input"
+                name="issue"
+                data-i18n-placeholder="costCheck.placeholder"
+                placeholder="Zum Beispiel: Hinterreifen ist platt und die hintere Bremse schleift. Oder: Ich brauche eine große E-Bike Inspektion."
+              ></textarea>
+
+              <div class="kostencheck-chips" aria-label="Schnellbeispiele">
+                <button class="chip-btn" type="button" data-chip-index="0" data-example="Hinterreifen ist platt, Schlauch wechseln">Platter Reifen</button>
+                <button class="chip-btn" type="button" data-chip-index="1" data-example="Bremsen schleifen und die Schaltung springt">Bremsen &amp; Schaltung</button>
+                <button class="chip-btn" type="button" data-chip-index="2" data-example="Ich brauche eine große E-Bike Inspektion komplett">Große E-Bike Inspektion</button>
+                <button class="chip-btn" type="button" data-chip-index="3" data-example="Achter im Vorderrad, Laufrad eiert">Achter im Rad</button>
+                <button class="chip-btn" type="button" data-chip-index="4" data-example="Mein altes 70er-Rennrad braucht eine große Inspektion">Altes Rennrad / Klassiker</button>
+              </div>
+
+              <button class="btn btn--primary" type="submit" id="kostencheck-submit" data-i18n="costCheck.submit">
+                Preis schätzen
+              </button>
+            </form>
+
+            <div class="kostencheck-result" id="kostencheck-result" aria-live="polite">
+              <div class="kostencheck-result__placeholder">
+                <strong data-i18n="costCheck.emptyStrong">Sofortige Ersteinschätzung</strong>
+                <span data-i18n="costCheck.emptyText">Tippe dein Anliegen links ein oder wähle ein Beispiel aus und klicke auf „Preis schätzen“. Du bekommst direkt einen klaren Richtwert und kannst deine Anfrage unverbindlich per WhatsApp an uns senden.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Vorher & Nachher -->
+    <section class="section" id="vorher-nachher">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="gallery.eyebrow">VORHER &amp; NACHHER</span>
+          <h2 class="section-title" data-i18n="gallery.title">Von 70er-Klassiker bis modernes E-Bike</h2>
+          <p class="section-lead" data-i18n="gallery.lead">
+            Echte Werkstatt-Ergebnisse aus Berlin-Reinickendorf. Klicke auf ein Bild, um die Details groß anzuschauen.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            class="gallery-card"
+            type="button"
+            data-gallery-index="0"
+            data-lightbox-src="assets/vorher-nachher-rennrad.jpg"
+            data-lightbox-title="70er-Stahl-Rennrad wieder fit"
+            data-lightbox-caption="Große Inspektion &amp; Laufrad zentriert · Oft am selben Tag fertig"
+          >
+            <span class="gallery-card__media">
+              <img src="assets/vorher-nachher-rennrad.jpg" alt="Vorher und Nachher: 70er-Stahl-Rennrad nach großer Inspektion und Laufradzentrierung" loading="lazy" width="600" height="800">
+              <span class="gallery-card__zoom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+                <span data-i18n="gallery.zoom">Vergrößern</span>
+              </span>
+            </span>
+            <span class="gallery-card__body">
+              <span class="gallery-card__title" data-i18n="gallery.cards.0.title">70er-Stahl-Rennrad wieder fit</span>
+              <span class="gallery-card__meta" data-i18n="gallery.cards.0.meta">Große Inspektion (ab 89 €) &amp; Laufrad zentriert</span>
+            </span>
+          </button>
+
+          <button
+            class="gallery-card"
+            type="button"
+            data-gallery-index="1"
+            data-lightbox-src="assets/vorher-nachher-alltagsrad.jpg"
+            data-lightbox-title="Platten &amp; Bremse in Minuten gelöst"
+            data-lightbox-caption="Schlauchwechsel ab 18 € · Bremsen &amp; Schaltung ab 25 €"
+          >
+            <span class="gallery-card__media">
+              <img src="assets/vorher-nachher-alltagsrad.jpg" alt="Vorher und Nachher: Alltagsrad nach Schlauchwechsel und Bremseneinstellung" loading="lazy" width="600" height="800">
+              <span class="gallery-card__zoom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+                <span data-i18n="gallery.zoom">Vergrößern</span>
+              </span>
+            </span>
+            <span class="gallery-card__body">
+              <span class="gallery-card__title" data-i18n="gallery.cards.1.title">Platten &amp; Bremse in Minuten gelöst</span>
+              <span class="gallery-card__meta" data-i18n="gallery.cards.1.meta">Schlauchwechsel ab 18 € · Bremsen &amp; Schaltung ab 25 €</span>
+            </span>
+          </button>
+
+          <button
+            class="gallery-card"
+            type="button"
+            data-gallery-index="2"
+            data-lightbox-src="assets/vorher-nachher-ebike.jpg"
+            data-lightbox-title="Modernes E-Bike wieder topfit"
+            data-lightbox-caption="E-Bike Check ab 39 € · Große E-Bike Inspektion ab 150 €"
+          >
+            <span class="gallery-card__media">
+              <img src="assets/vorher-nachher-ebike.jpg" alt="Vorher und Nachher: Modernes E-Bike nach E-Bike Check und großer E-Bike Inspektion" loading="lazy" width="600" height="800">
+              <span class="gallery-card__zoom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+                <span data-i18n="gallery.zoom">Vergrößern</span>
+              </span>
+            </span>
+            <span class="gallery-card__body">
+              <span class="gallery-card__title" data-i18n="gallery.cards.2.title">Modernes E-Bike wieder topfit</span>
+              <span class="gallery-card__meta" data-i18n="gallery.cards.2.meta">E-Bike Check ab 39 € · Große E-Bike Inspektion ab 150 €</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="gallery-cta">
+          <p data-i18n="gallery.ctaText">Dein Fahrrad soll auch wieder so sauber laufen? Schick uns einfach ein Foto!</p>
+          <a class="btn btn--primary" href="https://wa.me/4915222740300" data-wa="vorherNachher" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span data-i18n="gallery.ctaBtn">Foto per WhatsApp schicken</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Klassiker -->
+    <section class="section section--subtle" id="klassiker">
+      <div class="container klassiker-grid">
+        <div class="klassiker__media">
+          <img src="assets/klassiker-rad.jpg" alt="Restauriertes hellblaues 70er-Stahl-Rennrad mit braunem Ledersattel in der Werkstatt" loading="lazy" width="900" height="675">
+        </div>
+        <div>
+          <span class="eyebrow" data-i18n="klassiker.eyebrow">Klassiker</span>
+          <h2 class="section-title" data-i18n="klassiker.title">Ein Herz für alte Räder</h2>
+          <p class="section-lead" data-i18n="klassiker.lead">
+            Stahlrahmen, Hollandrad oder Rennrad aus den 70ern: Auch Oldtimer und Vintage-Räder machen wir mit viel Sorgfalt wieder fahrbereit – ohne dir unnötig ein neues Rad aufzuschwatzen.
+          </p>
+          <ul class="klassiker__list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span data-i18n="klassiker.bullets.0">Stahlrahmen, Hollandräder &amp; 70er/80er-Rennräder</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span data-i18n="klassiker.bullets.1">Ehrliche Einschätzung, was sich wirklich lohnt</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span data-i18n="klassiker.bullets.2">Passende Ersatzteile, Züge, Lager &amp; saubere Justierung</span>
+            </li>
+          </ul>
+          <a class="btn btn--outline" href="https://wa.me/4915222740300" data-wa="klassiker" target="_blank" rel="noopener noreferrer" data-i18n="klassiker.cta">
+            Klassiker anfragen
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Hausbesuch -->
+    <section class="section" id="hausbesuch">
+      <div class="container">
+        <div class="hausbesuch-card">
+          <div>
+            <div class="hausbesuch-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+                <path d="M9 21v-6h6v6" />
+              </svg>
+            </div>
+            <span class="eyebrow" data-i18n="hausbesuch.eyebrow">Hausbesuch</span>
+            <h2 class="hausbesuch-card__title" data-i18n="hausbesuch.title">Kein Weg in die Werkstatt? Wir kommen zu dir nach Hause</h2>
+            <p class="hausbesuch-card__text" data-i18n="hausbesuch.text">
+              Dein E-Bike ist zu schwer zum Schieben, dein Reifen komplett platt oder du hast mehrere Räder im Hof? Nach Vereinbarung kommen wir direkt zu dir in Berlin-Reinickendorf und Umgebung.
+            </p>
+            <div class="hausbesuch-card__tags">
+              <span class="hausbesuch-tag" data-i18n="hausbesuch.tags.0">Hausbesuche nach Vereinbarung</span>
+              <span class="hausbesuch-tag" data-i18n="hausbesuch.tags.1">Ideal für E-Bikes &amp; Familienräder</span>
+            </div>
+          </div>
+
+          <div class="hausbesuch-card__cta">
+            <a class="btn btn--primary" href="https://wa.me/4915222740300" data-wa="hausbesuch" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span data-i18n="hausbesuch.ctaWa">Hausbesuch per WhatsApp anfragen</span>
+            </a>
+            <a class="btn btn--outline" href="tel:+4915222740300" data-phone-link translate="no">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span data-config="phoneDisplay">0152 22740300</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Dark Charcoal Ablauf -->
+    <section class="section section--dark" id="ablauf">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="ablauf.eyebrow">So einfach geht's</span>
+          <h2 class="section-title" data-i18n="ablauf.title">In 3 Schritten zurück aufs Rad</h2>
+          <p class="section-lead" data-i18n="ablauf.lead">
+            Unkompliziert, direkt und ohne Papierkram – genau so, wie eine Kiez-Werkstatt sein sollte.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card__num" aria-hidden="true">1</div>
+            <h3 class="step-card__title" data-i18n="ablauf.steps.0.title">Foto per WhatsApp schicken</h3>
+            <p class="step-card__text" data-i18n="ablauf.steps.0.text">
+              Schick uns kurz ein Foto oder eine Beschreibung deines Problems – oder komm einfach ohne Termin in der Werkstatt vorbei.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num" aria-hidden="true">2</div>
+            <h3 class="step-card__title" data-i18n="ablauf.steps.1.title">Klare Preisansage vorab</h3>
+            <p class="step-card__text" data-i18n="ablauf.steps.1.text">
+              Wir sagen dir vor Beginn genau, was gemacht werden muss und was es kostet. Transparente Festpreise, keine bösen Überraschungen.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num" aria-hidden="true">3</div>
+            <h3 class="step-card__title" data-i18n="ablauf.steps.2.title">Rad repariert abholen</h3>
+            <p class="step-card__text" data-i18n="ablauf.steps.2.text">
+              Viele Reparaturen sind oft noch am selben Tag fertig. Wir melden uns, sobald dein Fahrrad abholbereit ist.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Standort & Öffnungszeiten -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="contact.eyebrow">Standort &amp; Öffnungszeiten</span>
+          <h2 class="section-title" data-i18n="contact.title">Komm vorbei oder schreib uns direkt</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Du findest uns in Berlin-Reinickendorf. Ohne Termin während der Öffnungszeiten – oder nach Vereinbarung direkt bei dir zu Hause.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-block">
+              <h3 data-i18n="contact.addressHeading">Werkstatt-Adresse</h3>
+              <p translate="no">
+                <strong data-config="businessName">Juans Bike Repair</strong><br>
+                <span data-config="street">Hechelstraße 37</span><br>
+                <span data-config="zipCity">13403 Berlin</span> (<span data-config="district">Berlin-Reinickendorf</span>)
+              </p>
+            </div>
+
+            <div class="contact-block">
+              <h3 data-i18n="contact.hoursHeading">Öffnungszeiten</h3>
+              <ul class="hours-list">
+                <li><span data-i18n="contact.days.0">Di–Fr</span><strong>10:00–18:00</strong></li>
+                <li><span data-i18n="contact.days.1">Sa</span><strong>10:00–14:00</strong></li>
+                <li><span data-i18n="contact.days.2">So–Mo</span><strong data-i18n="contact.closed">geschlossen</strong></li>
+              </ul>
+              <div class="hours-note" data-config="homeVisitHoursNote" data-i18n="contact.homeVisitNote">Hausbesuche nach Vereinbarung</div>
+            </div>
+
+            <div class="contact-block">
+              <h3 data-i18n="contact.directHeading">Direkter Kontakt</h3>
+              <div class="contact-links">
+                <a class="contact-link" href="tel:+4915222740300" data-phone-link translate="no">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span data-config="phoneDisplay">0152 22740300</span>
+                </a>
+                <a class="contact-link" href="https://wa.me/4915222740300" data-wa="repair" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <span data-i18n="contact.waWrite">WhatsApp schreiben</span>
+                </a>
+                <a class="contact-link" href="mailto:camilito2201@gmail.com" data-email-link translate="no">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="M22 6l-10 7L2 6" />
+                  </svg>
+                  <span data-config="email">camilito2201@gmail.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a class="map-grid" href="https://www.google.com/maps/search/?api=1&amp;query=Hechelstra%C3%9Fe%2037%2C%2013403%20Berlin" data-maps-link target="_blank" rel="noopener noreferrer" aria-label="Standort von Juans Bike Repair in Google Maps öffnen">
+            <span class="map-grid__pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <span class="map-grid__card">
+              <span class="map-grid__title" data-config="businessName" translate="no">Juans Bike Repair</span>
+              <span class="map-grid__address" translate="no">
+                <span data-config="fullAddress">Hechelstraße 37, 13403 Berlin</span><br>
+                <span data-config="district">Berlin-Reinickendorf</span>
+              </span>
+              <span class="btn btn--primary btn--sm" data-i18n="contact.openMaps">In Google Maps öffnen</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Dark Charcoal Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand brand--dark" href="index.html">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+                <circle cx="12" cy="12" r="8.5" />
+                <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+                <path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18" stroke-width="1.2" />
+              </svg>
+            </span>
+            <span class="brand__text" translate="no"><strong>Juans</strong> <span>Bike Repair</span></span>
+          </a>
+          <p class="footer-desc" data-i18n="footer.desc">
+            Deine Fahrradwerkstatt in Berlin-Reinickendorf. Schnelle, ehrliche Reparaturen für Cityräder, Rennräder, Klassiker und E-Bikes.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading" data-i18n="footer.navHeading">Navigation</h2>
+          <ul class="footer-list">
+            <li><a href="#leistungen" data-i18n="services.eyebrow">Leistungen &amp; Preise</a></li>
+            <li><a href="#kostencheck" data-i18n="nav.costCheck">Kosten-Check</a></li>
+            <li><a href="#vorher-nachher" data-i18n="nav.beforeAfter">Vorher &amp; Nachher</a></li>
+            <li><a href="#hausbesuch" data-i18n="nav.homeVisit">Hausbesuch</a></li>
+            <li><a href="#kontakt" data-i18n="nav.contact">Standort &amp; Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading" data-i18n="footer.contactHeading">Kontakt</h2>
+          <ul class="footer-list">
+            <li data-config="fullAddress" translate="no">Hechelstraße 37, 13403 Berlin</li>
+            <li><a href="tel:+4915222740300" data-phone-link data-config="phoneDisplay" translate="no">0152 22740300</a></li>
+            <li><a href="mailto:camilito2201@gmail.com" data-email-link data-config="email" translate="no">camilito2201@gmail.com</a></li>
+            <li data-i18n="footer.hoursLine">Di–Fr 10:00–18:00 · Sa 10:00–14:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 <span data-config="businessName" translate="no">Juans Bike Repair</span> · <span data-config="district" translate="no">Berlin-Reinickendorf</span></span>
+        <div class="footer-legal">
+          <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+          <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Dialog Lightbox für Vorher & Nachher -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__header">
+      <h2 class="lightbox__title" id="lightbox-title">Vorher &amp; Nachher</h2>
+      <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Schließen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="18" height="18" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div class="lightbox__content">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <div class="lightbox__footer">
+        <span class="lightbox__caption" id="lightbox-caption"></span>
+        <div class="lightbox__nav">
+          <button type="button" id="lightbox-prev" data-i18n="gallery.prev">← Zurück</button>
+          <button type="button" id="lightbox-next" data-i18n="gallery.next">Weiter →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="site-config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
