@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressum — Juans Bike Repair</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='18' fill='%23FF6A00'/%3E%3Ccircle cx='18' cy='18' r='10' fill='none' stroke='%23FFFFFF' stroke-width='2.2'/%3E%3Ccircle cx='18' cy='18' r='2.5' fill='%23FFFFFF'/%3E%3Cpath d='M18 8v20M8 18h20M11 11l14 14M25 11L11 25' stroke='%23FFFFFF' stroke-width='1.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <circle cx="12" cy="12" r="8.5" />
+            <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+            <path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand__text"><strong>Juans</strong> <span>Bike Repair</span></span>
+      </a>
+
+      <a class="btn btn--outline btn--sm" href="index.html" data-i18n="nav.backHome">← Zurück zur Startseite</a>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container">
+      <article class="legal-card">
+        <a class="legal-back" href="index.html">← Zurück zur Startseite</a>
+        <h1>Impressum</h1>
+
+        <div class="legal-notice">
+          <strong>Hinweis für den Inhaber:</strong> Einige Pflichtangaben (Nachname, USt-IdNr. bzw. Kleinunternehmer-Hinweis) sind aktuell noch Platzhalter. Öffne einfach die Datei <code>site-config.js</code> und trage dort einmalig deine echten Daten ein – Startseite, Impressum und Datenschutz aktualisieren sich dann automatisch.
+        </div>
+
+        <h2>Angaben gemäß § 5 DDG</h2>
+        <p>
+          <strong data-config="businessName">Juans Bike Repair</strong><br>
+          Inhaber: <span data-config="legal.ownerName">Juan [Nachname bitte in site-config.js ergänzen]</span><br>
+          Rechtsform: <span data-config="legal.businessForm">Einzelunternehmen (Fahrradwerkstatt)</span><br>
+          <span data-config="street">Hechelstraße 37</span><br>
+          <span data-config="zipCity">13403 Berlin</span>
+        </p>
+
+        <h2>Kontakt</h2>
+        <p>
+          Telefon: <a href="tel:+4915222740300" data-phone-link data-config="phoneDisplay">0152 22740300</a><br>
+          E-Mail: <a href="mailto:camilito2201@gmail.com" data-email-link data-config="email">camilito2201@gmail.com</a>
+        </p>
+
+        <h2>Umsatzsteuer-ID / Steuerlicher Hinweis</h2>
+        <p data-config="legal.vatNote">
+          [Bitte USt-IdNr. gemäß § 27a UStG oder Hinweis zur Kleinunternehmerregelung gemäß § 19 UStG ergänzen]
+        </p>
+
+        <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <p>
+          <span data-config="legal.responsibleMStV">Juan [Nachname bitte in site-config.js ergänzen]</span><br>
+          <span data-config="fullAddress">Hechelstraße 37, 13403 Berlin</span>
+        </p>
+
+        <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+        <p>
+          Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+        </p>
+
+        <h2>Haftung für Inhalte &amp; Links</h2>
+        <p>
+          Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Bei Verlinkungen auf externe Dienste (z. B. WhatsApp oder Google Maps) sind stets die jeweiligen Anbieter für die Inhalte der verlinkten Seiten verantwortlich.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 <span data-config="businessName">Juans Bike Repair</span> · <span data-config="district">Berlin-Reinickendorf</span></span>
+        <div class="footer-legal">
+          <a href="index.html">Startseite</a>
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
