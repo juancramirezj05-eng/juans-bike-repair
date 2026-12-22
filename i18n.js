@@ -217,6 +217,28 @@
         hoursLine: "Di–Fr 10:00–18:00 · Sa 10:00–14:00",
         imprint: "Impressum",
         privacy: "Datenschutz"
+      },
+      faq: {
+        eyebrow: "Häufige Fragen",
+        title: "Kurz & ehrlich beantwortet",
+        items: [
+          {
+            q: "Brauche ich einen Termin für eine Reparatur?",
+            a: "Nein – komm während unserer Öffnungszeiten (Di–Fr 10:00–18:00, Sa 10:00–14:00) einfach ohne Termin in der Hechelstraße 37 vorbei. Wenn du möchtest, schick uns vorab kurz ein Foto per WhatsApp."
+          },
+          {
+            q: "Wie lange dauert eine Reparatur?",
+            a: "Kleine Arbeiten wie Schlauch- oder Reifenwechsel erledigen wir meist in wenigen Minuten. Viele weitere Reparaturen sind oft noch am selben Tag abholbereit."
+          },
+          {
+            q: "Repariert ihr alle Marken – auch E-Bikes und alte Klassiker?",
+            a: "Ja! Wir reparieren Cityräder, Rennräder, E-Bikes aller gängigen Marken sowie alte Stahlrahmen, Hollandräder und Vintage-Rennräder aus den 70er/80er Jahren."
+          },
+          {
+            q: "Wie funktioniert der Hausbesuch?",
+            a: "Schreib uns kurz per WhatsApp oder ruf an – wir vereinbaren einen passenden Termin und reparieren dein Fahrrad direkt bei dir zu Hause, im Hof oder im Keller in Berlin-Reinickendorf und Umgebung."
+          }
+        ]
       }
     },
 
@@ -415,6 +437,28 @@
         hoursLine: "Tue–Fri 10:00–18:00 · Sat 10:00–14:00",
         imprint: "Legal Notice",
         privacy: "Privacy Policy"
+      },
+      faq: {
+        eyebrow: "FAQ",
+        title: "Quick & honest answers",
+        items: [
+          {
+            q: "Do I need an appointment for a repair?",
+            a: "No — simply drop by Hechelstraße 37 without an appointment during opening hours (Tue–Fri 10:00–18:00, Sat 10:00–14:00), or send us a quick photo on WhatsApp beforehand."
+          },
+          {
+            q: "How long does a repair take?",
+            a: "Quick jobs like tube or tire changes are usually done in just a few minutes. Many other repairs are often ready to pick up the same day."
+          },
+          {
+            q: "Do you repair all brands — including e-bikes and vintage bikes?",
+            a: "Yes! We repair city bikes, road bikes, e-bikes of all major brands, as well as classic steel frames, Dutch bikes, and 70s/80s vintage road bikes."
+          },
+          {
+            q: "How do home visits work?",
+            a: "Message us on WhatsApp or call us — we'll agree on a convenient time and repair your bike right at your home, courtyard, or cellar in Berlin-Reinickendorf and nearby."
+          }
+        ]
       }
     },
 
@@ -613,6 +657,28 @@
         hoursLine: "Mar–Vie 10:00–18:00 · Sáb 10:00–14:00",
         imprint: "Aviso legal",
         privacy: "Privacidad"
+      },
+      faq: {
+        eyebrow: "Preguntas frecuentes",
+        title: "Respuestas claras y rápidas",
+        items: [
+          {
+            q: "¿Necesito cita previa para una reparación?",
+            a: "No — ven sin cita a Hechelstraße 37 en nuestro horario (Mar–Vie 10:00–18:00, Sáb 10:00–14:00) o envíanos una foto por WhatsApp antes."
+          },
+          {
+            q: "¿Cuánto tarda una reparación?",
+            a: "Arreglos rápidos como pinchazos suelen estar listos en minutos, y muchas reparaciones el mismo día."
+          },
+          {
+            q: "¿Reparáis todas las marcas, e-bikes y bicis clásicas?",
+            a: "¡Sí! Bicicletas urbanas, de carretera, e-bikes de todas las marcas y bicicletas vintage de acero de los años 70 y 80."
+          },
+          {
+            q: "¿Cómo funciona el servicio a domicilio?",
+            a: "Escríbenos por WhatsApp o llámanos: acordamos una hora y reparamos tu bici directamente en tu casa, patio o sótano en Berlin-Reinickendorf."
+          }
+        ]
       }
     },
 
@@ -788,6 +854,16 @@
         hoursLine: "Sal–Cum 10:00–18:00 · Cmt 10:00–14:00",
         imprint: "Künye (Impressum)",
         privacy: "Gizlilik"
+      },
+      faq: {
+        eyebrow: "Sık Sorulan Sorular",
+        title: "Kısa ve net yanıtlar",
+        items: [
+          { q: "Tamir için randevu gerekli mi?", a: "Hayır — çalışma saatlerimizde (Sal–Cum 10:00–18:00, Cmt 10:00–14:00) Hechelstraße 37'ye randevusuz gelebilirsiniz." },
+          { q: "Tamir ne kadar sürer?", a: "Lastik değişimi gibi küçük işlemler genelde birkaç dakikada, pek çok tamir ise aynı gün biter." },
+          { q: "Tüm markaları, e-bisikletleri ve klasikleri tamir ediyor musunuz?", a: "Evet! Şehir, yol, tüm e-bike markaları ve 70/80'ler klasik çelik kadrolu bisikletleri tamir ediyoruz." },
+          { q: "Evde tamir nasıl işler?", a: "WhatsApp'tan yazın veya arayın — uygun bir saat belirleyip Berlin-Reinickendorf'ta doğrudan adresinize gelelim." }
+        ]
       }
     },
 
@@ -954,6 +1030,16 @@
         hoursLine: "الثلاثاء–الجمعة 10:00–18:00 · السبت 10:00–14:00",
         imprint: "البيانات القانونية",
         privacy: "الخصوصية"
+      },
+      faq: {
+        eyebrow: "الأسئلة الشائعة",
+        title: "إجابات سريعة وواضحة",
+        items: [
+          { q: "هل أحتاج إلى موعد مسبق؟", a: "لا، يمكنك الحضور بدون موعد إلى Hechelstraße 37 خلال ساعات العمل أو إرسال صورة عبر واتساب." },
+          { q: "كم يستغرق الإصلاح؟", a: "الأعمال السريعة مثل تغيير الإطار تستغرق دقائق، ومعظم الإصلاحات تجهز في نفس اليوم." },
+          { q: "هل تصلحون جميع الماركات والدراجات الكهربائية والكلاسيكية؟", a: "نعم! نصلح جميع دراجات المدينة والطرق والدراجات الكهربائية والدراجات الكلاسيكية القديمة." },
+          { q: "كيف تعمل الزيارة المنزلية؟", a: "راسلنا عبر واتساب أو اتصل بنا لنحدد موعداً مناسباً ونصلح دراجتك مباشرة في منزلك ببرلين راينيكندورف." }
+        ]
       }
     },
 
@@ -1121,6 +1207,16 @@
         hoursLine: "Wt–Pt 10:00–18:00 · Sob 10:00–14:00",
         imprint: "Nota prawna",
         privacy: "Prywatność"
+      },
+      faq: {
+        eyebrow: "Częste pytania",
+        title: "Krótko i konkretnie",
+        items: [
+          { q: "Czy muszę się wcześniej umawiać?", a: "Nie — wpadnij bez umawiania na Hechelstraße 37 w godzinach otwarcia lub wyślij zdjęcie na WhatsApp." },
+          { q: "Ile trwa naprawa?", a: "Wymiana dętki zajmuje zwykle kilka minut, a wiele napraw jest gotowych tego samego dnia." },
+          { q: "Czy naprawiacie wszystkie marki, e-bike'i i klasyki?", a: "Tak! Rowery miejskie, szosowe, e-bike'i wszystkich marek oraz klasyczne stalowe rowery vintage." },
+          { q: "Jak działa wizyta domowa?", a: "Napisz na WhatsApp lub zadzwoń — umówimy termin i naprawimy rower u Ciebie w Berlin-Reinickendorf." }
+        ]
       }
     },
 
@@ -1287,6 +1383,16 @@
         hoursLine: "Mar–Ven 10:00–18:00 · Sam 10:00–14:00",
         imprint: "Mentions légales",
         privacy: "Confidentialité"
+      },
+      faq: {
+        eyebrow: "Questions fréquentes",
+        title: "Réponses simples et directes",
+        items: [
+          { q: "Faut-il prendre rendez-vous ?", a: "Non — passez sans rendez-vous au Hechelstraße 37 pendant nos horaires d'ouverture ou envoyez une photo sur WhatsApp." },
+          { q: "Combien de temps dure une réparation ?", a: "Une crevaison est réglée en quelques minutes et la plupart des réparations sont prêtes le jour même." },
+          { q: "Réparez-vous toutes les marques, e-bikes et vélos anciens ?", a: "Oui ! Vélos de ville, route, e-bikes de toutes marques et vélos vintage en acier des années 70/80." },
+          { q: "Comment fonctionne la visite à domicile ?", a: "Écrivez-nous sur WhatsApp ou appelez-nous : nous convenons d'un créneau et venons réparer directement chez vous à Berlin-Reinickendorf." }
+        ]
       }
     },
 
@@ -1453,6 +1559,16 @@
         hoursLine: "Вт–Пт 10:00–18:00 · Сб 10:00–14:00",
         imprint: "Реквизиты",
         privacy: "Конфиденциальность"
+      },
+      faq: {
+        eyebrow: "Частые вопросы",
+        title: "Коротко и честно",
+        items: [
+          { q: "Нужно ли записываться заранее?", a: "Нет — приходите без записи на Hechelstraße 37 в часы работы или пришлите фото в WhatsApp." },
+          { q: "Сколько времени занимает ремонт?", a: "Замена камеры занимает несколько минут, а большинство ремонтов готово в тот же день." },
+          { q: "Вы чините все бренды, E-Bike и классику?", a: "Да! Городские, шоссейные велосипеды, E-Bike любых марок и винтажные стальные велосипеды 70–80-х." },
+          { q: "Как работает выезд на дом?", a: "Напишите в WhatsApp или позвоните — договоримся о времени и приедем прямо к вам в Berlin-Reinickendorf." }
+        ]
       }
     }
   };
